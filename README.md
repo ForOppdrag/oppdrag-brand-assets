@@ -31,4 +31,9 @@ Ce dépôt centralise les fichiers sources SVG utilisables pour les profils soci
 
 ## Usage
 
+Les ressources de marque ne sont pas assimilables à du code open source. Consulter les conditions du fichier [LICENSE](LICENSE) avant toute réutilisation. La disponibilité publique des fichiers n'accorde pas de droit général d'usage de la marque.
+
+
 Merci de conserver les proportions, les couleurs et les marges de sécurité des fichiers sources. Pour les usages publics, privilégier les exports haute résolution générés depuis ces SVG.
+
+[Site officiel Oppdrag.tech](https://oppdrag.tech/) · [Profil GitHub](https://github.com/ForOppdrag)
